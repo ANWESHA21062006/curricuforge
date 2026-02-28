@@ -1,0 +1,65 @@
+industry,role,skill
+Technology,Data Scientist,Python
+Technology,Data Scientist,Machine Learning
+Technology,Data Scientist,Statistics
+Technology,Data Scientist,SQL
+Technology,Web Developer,HTML
+Technology,Web Developer,CSS
+Technology,Web Developer,JavaScript
+Technology,Web Developer,React
+Technology,AI Engineer,Deep Learning
+Technology,AI Engineer,TensorFlow
+Technology,Software Engineer,Data Structures
+Technology,Software Engineer,Algorithms
+
+Cloud,Cloud Engineer,AWS
+Cloud,Cloud Engineer,Docker
+Cloud,Cloud Engineer,Kubernetes
+Cloud,Cloud Engineer,Linux
+
+Cybersecurity,Cybersecurity Analyst,Networking
+Cybersecurity,Cybersecurity Analyst,Ethical Hacking
+Cybersecurity,Cybersecurity Analyst,Cryptography
+Cybersecurity,Cybersecurity Analyst,Firewalls
+
+Finance,Financial Analyst,Excel
+Finance,Financial Analyst,Financial Modeling
+Finance,Financial Analyst,Accounting
+Finance,Investment Banker,Valuation
+Finance,Investment Banker,Corporate Finance
+
+Marketing,Digital Marketer,SEO
+Marketing,Digital Marketer,Google Ads
+Marketing,Digital Marketer,Content Strategy
+Marketing,Brand Manager,Market Research
+
+Healthcare,Clinical Data Analyst,Healthcare Analytics
+Healthcare,Clinical Data Analyst,Data Visualization
+Healthcare,Medical Officer,Patient Care
+Healthcare,Medical Officer,Emergency Response
+
+Education,Professor,Teaching
+Education,Professor,Research
+Education,School Teacher,Classroom Management
+Education,School Teacher,Subject Expertise
+
+Military,Army Officer,Leadership
+Military,Army Officer,Strategic Planning
+Military,Army Officer,Physical Fitness
+Military,Army Officer,Decision Making
+Military,Infantry Soldier,Weapons Handling
+Military,Infantry Soldier,Tactical Operations
+Military,Infantry Soldier,Discipline
+Military,Military Engineer,Engineering Design
+Military,Military Engineer,Bridge Construction
+Military,Military Engineer,Explosive Handling
+
+Law Enforcement,Police Officer,Law Enforcement
+Law Enforcement,Police Officer,Investigation
+Law Enforcement,Police Officer,Crisis Management
+
+Aviation,Pilot,Aviation Knowledge
+Aviation,Pilot,Navigation
+Aviation,Pilot,Decision Making
+Aviation,Air Traffic Controller,Airspace Management
+Aviation,Air Traffic Controller,Communication Skills
